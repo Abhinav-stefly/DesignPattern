@@ -1,15 +1,17 @@
 package ATMMachine.models;
 
+import ATMMachine.Enums.CardType;
+
 public class Card {
     private final long cardNumber;
 
     private final int pin ;
 
     private final String name;
-    private final String cardType;
+    private final CardType cardType;
     private final String bankName;
 
-    public Card(long cardNumber, int pin, String name, String cardType, String bankName){
+    public Card(long cardNumber, int pin, String name, CardType cardType, String bankName){
         this.bankName=bankName;
         this.cardNumber=cardNumber;
         this.name=name;
@@ -29,7 +31,7 @@ public class Card {
         return name;
     }
 
-    public String getCardType() {
+    public CardType getCardType() {
         return cardType;
     }
 
