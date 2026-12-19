@@ -13,7 +13,7 @@ public class ATM {
     public ATM (String atmId){
         this.atmId=atmId;
         this.backendAPI = new NodeBackendAPI();
-        this.state= new ReadyForTransactionState(this, this.backendAPI);
+        this.state= new ReadyForTransactionState(this);
     }
 
     public String getAtmId() {
@@ -23,5 +23,9 @@ public class ATM {
 this.state= newState;
 // now call the server state persist the change
         this.backendAPI.updateState(new UpdateStateRequestDTO(this.atmId,newState.getState()));
+    }
+
+    public void changeS() {
+
     }
 }

@@ -1,15 +1,16 @@
 package ATMMachine.state;
 
 import ATMMachine.Enums.ATMState;
+import ATMMachine.models.Card;
 
 public interface State {
     int initTransaction();
 
-    boolean readCardDetailandPin();
+    boolean readCardDetailandPin(Card card, String pin);
 
-    int dispenseCash(int transactionId);
-
+    int dispenseCash(Card card, int amount,int transactionId);
+ boolean cancelTransaction(int transactionId);
     void ejectCard();
-    boolean readCashWithdrawlDetails(int  transactionId, int amount);
+    boolean readCashWithdrawlDetails(Card card, int  transactionId, int amount);
     ATMState getState();
 }

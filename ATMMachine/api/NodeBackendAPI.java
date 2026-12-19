@@ -1,6 +1,7 @@
 package ATMMachine.api;
 
 import ATMMachine.DTO.CreateTransactionRequestDTO;
+import ATMMachine.DTO.GetAtmAmountRequestDTO;
 import ATMMachine.DTO.UpdateStateRequestDTO;
 
 public class NodeBackendAPI implements BackendAPI {
@@ -16,5 +17,10 @@ public class NodeBackendAPI implements BackendAPI {
         // assume that there is the implementation that calls the backend to update the state of the ATM
 
         return true;
+    }
+
+    @Override
+    public int getAtmAmount(GetAtmAmountRequestDTO getAtmAmountRequestDTO) {
+        return 10000;
     }
 }
