@@ -42,6 +42,10 @@ public class Elevator {
         return currentFloor;
     }
 
+    public int getPendingCount(){
+        return floorStops.count();
+    }
+
     public boolean isIdle(){
         return direction== Direction.IDLE;
     }
