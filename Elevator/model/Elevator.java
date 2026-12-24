@@ -10,11 +10,11 @@ public class Elevator {
     private int currentFloor;
 
 
-    public Elevator(int id, Direction direction, FloorStops floorStops, Door door, int currentFloor) {
+    public Elevator(int id, int totalFloor, int currentFloor) {
         this.id = id;
-        this.direction = direction;
-        this.floorStops = floorStops;
-        this.door = door;
+        this.direction = Direction.IDLE;
+        this.floorStops = new FloorStops(totalFloor);
+        this.door = new Door();
         this.currentFloor = currentFloor;
     }
 

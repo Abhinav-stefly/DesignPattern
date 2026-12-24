@@ -51,4 +51,11 @@ public class ElevatorController {
             elevatorMovementService.step(e);
         }
     }
+    public boolean hasWork(){
+        if(pendingRequestService.hasPending()) return true;
+
+        for(Elevator e : eLevatorList){
+            if(e.hasStops()) return true;
+        }
+    return false;}
 }
