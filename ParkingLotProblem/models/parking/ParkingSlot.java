@@ -49,6 +49,7 @@ public abstract class ParkingSlot {
         if(isVehicleSupported){
             this.vehicle = vehicle;
             this.status= ParkingSlotStatus.OCCUPIED;
+            System.out.println(" vehicle parked");
             return;
         }
         System.out.println("vehicle type not supported");

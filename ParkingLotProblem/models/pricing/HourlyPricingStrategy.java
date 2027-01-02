@@ -4,14 +4,12 @@ public class HourlyPricingStrategy implements PricingStrategy{
     private final int PricePerHour;
     private int numberOfHours;
 
-    public HourlyPricingStrategy(int pricePerHour) {
+    public HourlyPricingStrategy(int pricePerHour, int numberOfHours) {
         PricePerHour = pricePerHour;
-        this.numberOfHours=1;
+        this.numberOfHours=numberOfHours;
     }
 
-    public void setNumberOfHours(int numberOfHours) {
-        this.numberOfHours = numberOfHours;
-    }
+
 
     @Override
     public int calculatePrice() {
